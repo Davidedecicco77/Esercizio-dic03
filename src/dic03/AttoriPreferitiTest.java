@@ -16,6 +16,8 @@ public class AttoriPreferitiTest {
 		String attoreSpostato = mieiAttori.attoriPreferiti.remove(0);
 		mieiAttori.attoriPreferiti.add(2, attoreSpostato);
 		
+		System.out.println("--------------------------");
+		
 		mieiAttori.stampaLista();		
 
 	}
