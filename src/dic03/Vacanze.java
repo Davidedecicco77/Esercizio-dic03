@@ -5,12 +5,17 @@ public class Vacanze {
 	public int anniDiServizio;
 	
 	public void setVacanze() {
-		giorniVacanze = new int [] { 10, 15, 15, 15, 20, 20, 25, 25, 25, 25, 25};
-				
+		giorniVacanze = new int [] { 10, 15, 20, 25};
 	}
 	
 	public void mostraGiorniVacanze() {
+		if (anniDiServizio < 0) {
+			System.out.println("Errore: anni di servizio non validi!");
+			return;
+		}
 		
-		System.out.println("Anni di servizio: " + anniDiServizio + " -> Giorni di ferie: " + giorniVacanze[anniDiServizio]);
+		int indice = Math.min(3, (anniDiServizio + 2) / 3 + anniDiServizio / 6);
+		
+		System.out.println("Anni di servizio: " + anniDiServizio + " -> Giorni di ferie: " + giorniVacanze[indice]);
 	}
 }
