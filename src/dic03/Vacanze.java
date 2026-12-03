@@ -13,22 +13,24 @@ public class Vacanze {
 	}
 	
 	public void mostraGiorniVacanze() {
-		int indice;
 		
-		if (anniDiServizio < 0) {
-			System.out.println("Errore: anni di servizio non validi!");
+		if(anniDiServizio < 0) {
+			System.out.println("Errore: gli anni di servizio inseriti non sono validi!");
 			return;
 		}
 		
+		int [] soglie;
+		soglie = new int[3];
+		soglie[0] = 1;
+		soglie[1] = 4;
+		soglie[2] = 6;
 		
-		if(anniDiServizio < 1) {
-			indice = 0;
-		} else if (anniDiServizio <= 3) {
-			indice = 1;
-		} else if (anniDiServizio <= 5) {
-			indice = 2;
-		} else {
-			indice = 3;
+		int indice = 0;
+		
+		for (int i = 0; i < 3; i++) {
+			if (anniDiServizio >= soglie[i]) {
+				indice++;
+			}
 		}
 		
 		System.out.println("Anni di servizio: " + anniDiServizio + " -> Giorni di ferie spettanti: " + giorniVacanze[indice]);
