@@ -5,11 +5,11 @@ public class VacanzeTest {
 	public static void main(String[] args) {
 		Vacanze mieVacanze = new Vacanze();
 		mieVacanze.setVacanze();
-		mieVacanze.anniDiServizio = 6;
+		mieVacanze.anniDiServizio = 1;
 		mieVacanze.mostraGiorniVacanze();
-		mieVacanze.anniDiServizio =3;
+		mieVacanze.anniDiServizio = 5;
 		mieVacanze.mostraGiorniVacanze();
-		mieVacanze.anniDiServizio = 4;
+		mieVacanze.anniDiServizio = 10;
 		mieVacanze.mostraGiorniVacanze();
 
 	}
